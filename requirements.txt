@@ -4,3 +4,4 @@ numpy
 scipy
 apscheduler
 requests 
+python-telegram-bot
